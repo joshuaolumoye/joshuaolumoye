@@ -1,44 +1,42 @@
-# Hi there, I'm Joshua 👋
+Hi there, I'm Joshua 👋
+Full-Stack Engineer | Go & PHP (Laravel) | Next.js | React Native | Backend Architect
 
-### Senior Backend Engineer | Go & PHP Specialist | Full-Stack Developer
+I’m a full-stack engineer with 5+ years of experience building scalable, production-ready systems. I focus on clean architecture, performance, and shipping reliable software that works in real-world environments.
 
-I'm a passionate backend engineer with 4+ years of experience building high-performance, scalable systems. I love solving complex problems and delivering clean, efficient code that actually works in production.
+🚀 What I Do
+Backend Architecture – Design scalable systems that handle real production traffic
+Full-Stack Development – Build web and mobile apps using Next.js, React, and React Native
+Performance Optimization – Improve system speed, stability, and scalability
+API Development – RESTful APIs, integrations, and real-time systems
+Cloud & Infrastructure – Deploy and manage applications using modern cloud platforms
+💻 Tech Stack
 
-## 🚀 What I Do
+Backend (Expert Level)
 
-- **Backend Architecture** - Design and build scalable backend systems that handle real traffic
-- **Performance Optimization** - Turn slow endpoints into lightning-fast responses (sub-200ms is my standard)
-- **Team Leadership** - Mentor junior developers and lead backend teams
-- **API Development** - RESTful, gRPC, WebSockets - you name it
+Go (Golang) – high-performance backend systems, microservices
+PHP Laravel – APIs, business systems, integrations
+PostgreSQL, MySQL, Redis
+Docker, Microservices, System Design
 
-## 💻 Tech Stack
+Frontend / Full-Stack
 
-**Backend (Expert Level)**
-- Go (Golang) - Event-driven architecture, high-performance systems
-- PHP Laravel - Full-stack applications, payment integrations
-- PostgreSQL, MySQL, Redis
-- Docker, Microservices
+Next.js (App Router), React
+React Native (mobile & cross-platform apps)
+TypeScript, responsive UI development
 
-**Frontend (Proficient)**
-- TypeScript, React, Next.js
-- Building modern, responsive UIs
+Cloud & Tools
 
-**Tools & Others**
-- Stripe & Payment Gateways
-- WebSockets & Real-time systems
-- Git, CI/CD, Cloud deployments
+Supabase (Auth, DB, Storage, RLS)
+Vercel, Cloudflare, cloud hosting & deployment
+Stripe & payment integrations
+WebSockets, CI/CD, Git
+🏆 Recent Work
+Backend Architect @ BOA Automate – built scalable backend systems with Go and integrated Next.js frontend
+Full-Stack Engineer @ KwiikPOS – built web + mobile POS platform (React Native, Go, MySQL)
+Intellic Solutions – enterprise internal system (Next.js + Go + Supabase), deployed on Vercel & Cloudflare
+Earlier Projects – FindBetter, Borderless Banking (bbanking.capital)
+📫 Let’s Connect
+💼 Open to full-time roles and serious SaaS builds
+📧 joshuaolumoye@gmail.com
 
-## 🏆 Recent Wins
-
-- **Backend Lead @ BOA** - optimized all endpoints to <200ms response time
-- **Founding Engineer @ Companiox** - Built entire backend infrastructure for social media startup
-- **Scalable Systems** - Designed event-driven architectures handling thousands of concurrent users
-
-## 📫 Let's Connect
-
-- 💼 Open to interesting projects and collaborations
-- 📧 joshuaolumoye@gmail.com
-
----
-
-*"Fast, clean, and scalable - that's how I build."*
+"Build it clean. Make it scale. Keep it simple."
